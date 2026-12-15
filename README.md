@@ -1,10 +1,4 @@
-# Louxhaus
-
-We build software and instruments for our home. Some projects help us with
-everyday tasks, like sharing a shopping list. Others help us understand how
-the house works and what needs attention.
-
-We design for privacy, local control, and reliability. Our goal is to keep
-essential systems working even when the internet is down.
-
-[louxhaus.com](https://louxhaus.com/) · [Louxhaus engineering](https://louxhaus.dev/)
+<picture>
+  <source media="(max-width: 600px)" srcset="./profile/assets/chartroom-mobile.png">
+  <img src="./profile/assets/chartroom.png" alt="Louxhaus Chartroom concept. A simulated two-story garden house has 42 devices online over Ethernet, Wi-Fi and Thread. A 2.5 Gb/s link connects the downstairs study to the music studio above. Four access points cover both floors and the garden.">
+</picture>
